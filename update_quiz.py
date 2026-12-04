@@ -83,10 +83,10 @@ def save_manifest(m):
 
 
 def load_courses():
-    """Load curated, sourceless question sets from courses/*.json.
+    """Load curated question sets from courses/*.json.
 
     Each file is a JSON array of question dicts already in final shape:
-      {question, type, options:[{text,correct}], explanation, source, course}
+      {question, type, options:[{text,correct}], explanation, source, course, subject}
     A question's course defaults to the file's name stem (e.g. courses/copilot.json
     -> course "copilot") when the question itself doesn't specify one.
     """
@@ -158,14 +158,17 @@ def build():
         seen.add(key)
         n_correct = sum(1 for o in opts if o.get("correct"))
         qtype = "multiple" if n_correct > 1 else (q.get("type") or "single")
-        kept.append({
+        entry = {
             "question": str(qt).strip(),
             "type": qtype,
             "options": [{"text": str(o.get("text", "")).strip(), "correct": bool(o.get("correct"))} for o in opts],
             "explanation": q.get("explanation") or None,
             "course": course,
             "source": q.get("source") or None,
-        })
+        }
+        if q.get("subject"):
+            entry["subject"] = q["subject"]
+        kept.append(entry)
 
     with open(QUESTIONS_JSON, "w") as f:
         json.dump(kept, f, indent=2, ensure_ascii=False)

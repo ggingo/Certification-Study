@@ -1,0 +1,2579 @@
+[
+  {
+    "question": "As a GitHub Organization administrator, you want users to authenticate using a corporate identity provider. Which of the following is a way to achieve this?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Setup SAML SSO",
+        "correct": true
+      },
+      {
+        "text": "Corporate SSH Keys",
+        "correct": false
+      },
+      {
+        "text": "Setup OAuth SSO",
+        "correct": false
+      },
+      {
+        "text": "Setup MFA",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating-with-saml-single-sign-on/about-authentication-with-saml-single-sign-on#about-authentication-with-saml-sso",
+    "course": "admin"
+  },
+  {
+    "question": "What is the GitHub Dependabot dependency graph?",
+    "type": "single",
+    "options": [
+      {
+        "text": "It is a representation of a repository's dependencies and dependents.",
+        "correct": true
+      },
+      {
+        "text": "There is no such thing as the dependency graph.",
+        "correct": false
+      },
+      {
+        "text": "It is a tool that automatically proposes version updates to dependencies in a repository.",
+        "correct": false
+      },
+      {
+        "text": "It is a GitHub maintained list of known vulnerabilities in open source software packages.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-graph",
+    "course": "admin"
+  },
+  {
+    "question": "Which is the minimum level of support that provides help with installing and using Advanced Security?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Enterprise Support",
+        "correct": true
+      },
+      {
+        "text": "GitHub Premium Support",
+        "correct": false
+      },
+      {
+        "text": "GitHub Standard Support",
+        "correct": false
+      },
+      {
+        "text": "GitHub Community Support",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server/support/learning-about-github-support/about-github-support#about-github-support",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following issues can GitHub Support help resolve?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Installing and using GitHub Enterprise Server",
+        "correct": true
+      },
+      {
+        "text": "Identifying and verifying the causes of suspected errors",
+        "correct": true
+      },
+      {
+        "text": "Installing and using Advanced Security",
+        "correct": true
+      },
+      {
+        "text": "Assistance with GitHub account and billing queries",
+        "correct": true
+      },
+      {
+        "text": "Technical advice on third-party integrations like Jira",
+        "correct": false
+      },
+      {
+        "text": "Help with external CI/CD tools such as Jenkins",
+        "correct": false
+      },
+      {
+        "text": "Guidance on writing/debugging new queries for CodeQL",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server/support/learning-about-github-support/about-github-support#scope-of-support",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following are correct methods to generate and share a diagnostic file for GitHub Enterprise Server?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Use the `ghe-diagnostics` command-line utility to retrieve the diagnostics for your instance.",
+        "correct": true
+      },
+      {
+        "text": "Create a diagnostic file from the Management Console by navigating to the Support tab and clicking `Download diagnostics info`.",
+        "correct": true
+      },
+      {
+        "text": "Use the `ghe-support-bundle` command to create and upload the diagnostic file.",
+        "correct": false
+      },
+      {
+        "text": "Generate a diagnostic file using the GitHub mobile app.",
+        "correct": false
+      },
+      {
+        "text": "Run the `ghe-diagnostics -u` command to create and automatically upload the diagnostic file to GitHub Support.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server/support/contacting-github-support/providing-data-to-github-support#creating-and-sharing-diagnostic-files",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following is the correct procedure for generating a support bundle in GitHub Enterprise Server?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Navigate to your GitHub Enterprise Server instance, select the `Site admin` page, then `Management Console`. Choose `Support` in the top navigation bar and click `Download support bundle`.",
+        "correct": true
+      },
+      {
+        "text": "Generate and download a support bundle directly to your local machine via SSH using the `ghe-support-bundle -o > support-bundle.tgz` CLI command.",
+        "correct": true
+      },
+      {
+        "text": "First, access the `Settings` in your enterprise account, click on `License`, and under `GitHub Enterprise Help`, select `Upload a support bundle`. This will automatically generate and download the support bundle.",
+        "correct": false
+      },
+      {
+        "text": "Click your profile, then `Enterprises`. In the enterprise account sidebar, select `Settings` and under `License`, click `Generate a support bundle`. This will create and download the bundle.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.15/support/contacting-github-support/providing-data-to-github-support#creating-and-sharing-support-bundles",
+    "course": "admin"
+  },
+  {
+    "question": "Which endpoints does the GitHub API provide to administer your enterprise?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Admin stats",
+        "correct": true
+      },
+      {
+        "text": "Audit log",
+        "correct": true
+      },
+      {
+        "text": "Billing",
+        "correct": true
+      },
+      {
+        "text": "Code security and analysis",
+        "correct": true
+      },
+      {
+        "text": "License",
+        "correct": true
+      },
+      {
+        "text": "SCIM",
+        "correct": true
+      },
+      {
+        "text": "Marketplace",
+        "correct": false
+      },
+      {
+        "text": "Projects",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/rest/enterprise-admin",
+    "course": "admin"
+  },
+  {
+    "question": "What are the steps to install a GitHub App from GitHub Marketplace for an organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Browse GitHub Marketplace, select the app, choose a plan, select the organization, and then review and install the app.",
+        "correct": true
+      },
+      {
+        "text": "Navigate to organization settings, select \"Installed apps\", then manually add the app's client ID to install it.",
+        "correct": false
+      },
+      {
+        "text": "Install the app using the GitHub CLI with the `gh app install` command, specifying the organization name.",
+        "correct": false
+      },
+      {
+        "text": "Clone the app's repository and run the installation script locally to register it with your organization.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/apps/using-github-apps/installing-a-github-app-from-github-marketplace-for-your-organizations",
+    "course": "admin"
+  },
+  {
+    "question": "What are the benefits and risks of using apps and actions from the GitHub Marketplace?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Benefits include automation of workflows and enhanced functionality; risks include potential security vulnerabilities and dependency on third-party services.",
+        "correct": true
+      },
+      {
+        "text": "Benefits are limited to user interface improvements; risks include high costs and increased system complexity.",
+        "correct": false
+      },
+      {
+        "text": "The only benefit is the ease of installation; risks involve complete access to codebase and data.",
+        "correct": false
+      },
+      {
+        "text": "Benefits include official support from GitHub; risks include limited functionality and lack of customization options.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions",
+    "course": "admin"
+  },
+  {
+    "question": "What are the key implications of enabling SAML single sign-on (SSO) for an organization in GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "SAML SSO allows organization owners to control and secure access to organization resources.",
+        "correct": true
+      },
+      {
+        "text": "Enabling SAML SSO automatically provisions new GitHub accounts for all IdP users.",
+        "correct": false
+      },
+      {
+        "text": "Once SAML SSO is enabled, public repositories become inaccessible.",
+        "correct": false
+      },
+      {
+        "text": "Enabling SAML SSO requires members to authenticate through GitHub, not the IdP.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating-with-single-sign-on/about-authentication-with-single-sign-on",
+    "course": "admin"
+  },
+  {
+    "question": "What is a key difference between enabling SAML Single Sign-On (SSO) for all organizations in an enterprise account versus enabling it for a single organization in GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "SAML SSO for a single organization allows for different IdPs for each organization, whereas enabling it for all organizations mandates a single IdP for the entire enterprise.",
+        "correct": true
+      },
+      {
+        "text": "Enabling SAML SSO for all organizations requires separate authentication for each organization.",
+        "correct": false
+      },
+      {
+        "text": "Enabling SAML SSO for all organizations limits repository access to internal collaborators only.",
+        "correct": false
+      },
+      {
+        "text": "There is no difference in the implementation of SAML SSO between a single organization and all organizations in an enterprise account.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating-with-single-sign-on/about-authentication-with-single-sign-on",
+    "course": "admin"
+  },
+  {
+    "question": "Which GitHub Support level provides SLA and written support in English 24/7?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Premium Support",
+        "correct": true
+      },
+      {
+        "text": "GitHub Enterprise Support",
+        "correct": false
+      },
+      {
+        "text": "GitHub Standard Support",
+        "correct": false
+      },
+      {
+        "text": "GitHub Community Support",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server/support/learning-about-github-support/about-github-support#about-github-support",
+    "course": "admin"
+  },
+  {
+    "question": "What are the steps to enable and enforce SAML SSO for a single organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Navigate to your organization `Settings`, click on `Authentication security`, select `Enable SAML authentication`, configure IdP settings, test SAML configuration, and enforce SAML SSO.",
+        "correct": true
+      },
+      {
+        "text": "From `Enterprise account settings`, open `Security`, enable SAML SSO and enforce for all organizations; then configure the IdP. (This manages enterprise-wide SSO, not a single org.)",
+        "correct": false
+      },
+      {
+        "text": "In the organization, go to `Settings` → `Member privileges`, enable `SAML SSO`, add IdP metadata, and enforce without testing. (SAML is configured under `Authentication security`, and testing is required.)",
+        "correct": false
+      },
+      {
+        "text": "Open the repository’s `Settings`, choose `Security`, enable `SAML SSO`, configure the IdP, and enforce. (SAML SSO is set at the organization level, not per repository.)",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-saml-single-sign-on-for-your-organization/enabling-and-testing-saml-single-sign-on-for-your-organization#enabling-and-testing-saml-single-sign-on-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following identity providers (IdPs) is NOT officially supported and internally tested by GitHub Enterprise Cloud for SAML SSO?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Google Identity Platform",
+        "correct": true
+      },
+      {
+        "text": "Active Directory Federation Services (AD FS)",
+        "correct": false
+      },
+      {
+        "text": "Microsoft Entra ID",
+        "correct": false
+      },
+      {
+        "text": "Shibboleth",
+        "correct": false
+      },
+      {
+        "text": "Okta",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise#supported-identity-providers",
+    "course": "admin"
+  },
+  {
+    "question": "How do you require two-factor authentication (2FA) for an organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "In the organization's settings, under `Security`, select `Authentication security`, and then choose `Require two-factor authentication for everyone in your organization`.",
+        "correct": true
+      },
+      {
+        "text": "Go to the organization's page, click on `Members`, and individually set up 2FA for each member.",
+        "correct": false
+      },
+      {
+        "text": "In your organization's settings, under `Billing`, select `Require two-factor authentication for billing managers only`.",
+        "correct": false
+      },
+      {
+        "text": "Send an email to all organization members asking them to manually enable 2FA on their accounts.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-two-factor-authentication-for-your-organization/requiring-two-factor-authentication-in-your-organization#requiring-two-factor-authentication-in-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "Which identity providers (IdPs) support GitHub Enterprise Cloud SCIM API for organizations?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Microsoft Entra ID",
+        "correct": true
+      },
+      {
+        "text": "Okta",
+        "correct": true
+      },
+      {
+        "text": "OneLogin",
+        "correct": true
+      },
+      {
+        "text": "Amazon Cognito",
+        "correct": false
+      },
+      {
+        "text": "Google Identity Platform",
+        "correct": false
+      },
+      {
+        "text": "Auth0",
+        "correct": false
+      },
+      {
+        "text": "Keycloak",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-saml-single-sign-on-for-your-organization/about-scim-for-organizations#supported-identity-providers",
+    "course": "admin"
+  },
+  {
+    "question": "What is the primary function of Enterprise Managed Users in GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "To centrally manage identity and access of enterprise members on GitHub from an identity provider (IdP).",
+        "correct": true
+      },
+      {
+        "text": "To allow users to manage their own profile information and repository access independently.",
+        "correct": false
+      },
+      {
+        "text": "To enable users to create public content and collaborate with other users on GitHub.",
+        "correct": false
+      },
+      {
+        "text": "To provide a platform for individual developers to manage their private projects.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/enterprise-managed-users",
+    "course": "admin"
+  },
+  {
+    "question": "How are user accounts provisioned with Enterprise Managed Users?",
+    "type": "single",
+    "options": [
+      {
+        "text": "User accounts are provisioned by the enterprise's IdP, with access provided to GitHub Enterprise Cloud.",
+        "correct": true
+      },
+      {
+        "text": "User accounts are created manually by each user on GitHub.com.",
+        "correct": false
+      },
+      {
+        "text": "User accounts are provisioned by GitHub without any input from the enterprise's IdP.",
+        "correct": false
+      },
+      {
+        "text": "User accounts are automatically generated based on public email addresses.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/enterprise-managed-users",
+    "course": "admin"
+  },
+  {
+    "question": "What is required for a user to authenticate with an Enterprise Managed User account?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Users must authenticate on the company's IdP to access resources on GitHub.com.",
+        "correct": true
+      },
+      {
+        "text": "Users authenticate through a public GitHub login page without any enterprise interference.",
+        "correct": false
+      },
+      {
+        "text": "Authentication is bypassed for enterprise managed users for ease of access.",
+        "correct": false
+      },
+      {
+        "text": "Users provide a special GitHub-managed authentication token.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/understanding-iam-for-enterprises/about-enterprise-managed-users#authenticating-with-a-managed-user-account",
+    "course": "admin"
+  },
+  {
+    "question": "Which statement is true regarding usernames and profile information for Enterprise Managed Users?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Usernames and profile information are set through the enterprise's IdP and cannot be changed by the users.",
+        "correct": true
+      },
+      {
+        "text": "Users can change their usernames and profile information at any time on GitHub.",
+        "correct": false
+      },
+      {
+        "text": "Usernames and profile information are set by the users themselves during the GitHub account setup.",
+        "correct": false
+      },
+      {
+        "text": "GitHub automatically assigns random usernames and profile information for enhanced security.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/enterprise-managed-users",
+    "course": "admin"
+  },
+  {
+    "question": "What are the implications of a managed user needing to contribute to resources outside of the enterprise?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Managed users are not allowed to contribute to public resources, and they need a separate personal account for this purpose.",
+        "correct": true
+      },
+      {
+        "text": "Managed users can freely contribute to public resources and external enterprises without restrictions.",
+        "correct": false
+      },
+      {
+        "text": "Managed users must request special permission from GitHub to contribute to external resources.",
+        "correct": false
+      },
+      {
+        "text": "Contributions to external resources are automatically managed by the enterprise's IdP.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/understanding-iam-for-enterprises/about-enterprise-managed-users#supporting-developers-with-multiple-user-accounts-on-githubcom",
+    "course": "admin"
+  },
+  {
+    "question": "What is SCIM in the context of GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "SCIM, or System for Cross-domain Identity Management, is a protocol designed to automate identity provisioning and management. In GitHub, SCIM integrates with external Identity Providers (IdPs) to manage GitHub Enterprise Cloud organization memberships, using a base URL for SCIM endpoints to perform operations like listing, inviting, and updating user identities.",
+        "correct": true
+      },
+      {
+        "text": "SCIM is a user management system exclusive to GitHub, allowing users to customize their profiles and repositories. In GitHub, SCIM works by providing a platform-specific interface for these customizations.",
+        "correct": false
+      },
+      {
+        "text": "SCIM stands for System for Cross-domain Identity Management. It's a protocol that GitHub uses to manage internal database systems, focusing mainly on securing data and user information without integrating with any external systems.",
+        "correct": false
+      },
+      {
+        "text": "SCIM is a GitHub-specific tool used for enhancing the network performance of GitHub servers. It works by managing internet bandwidth and traffic within the GitHub ecosystem, ensuring optimal performance for all users.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-saml-single-sign-on-for-your-organization/about-scim-for-organizations",
+    "course": "admin"
+  },
+  {
+    "question": "What's the purpose of SCIM and team synchronization in GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Team synchronization connects GitHub teams with IdP groups for membership management, relying on SAML single sign-on, whereas SCIM automates identity provisioning and management across systems, including creating and updating user identities and access.",
+        "correct": true
+      },
+      {
+        "text": "Team synchronization is an automated process that allows users to manage their public profiles and repositories through a GitHub-specific interface.",
+        "correct": false
+      },
+      {
+        "text": "Team synchronization is used for internal data security and user information management, while SCIM is an interface for user profile and repository customization.",
+        "correct": false
+      },
+      {
+        "text": "Both team synchronization and SCIM in GitHub are used for user provisioning services, inviting non-members to join organizations and managing public profiles and repositories.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-saml-single-sign-on-for-your-organization/managing-team-synchronization-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "What are valid authentication methods available in GitHub?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Username and password (with optional 2FA)",
+        "correct": true
+      },
+      {
+        "text": "Personal access token (PAT)",
+        "correct": true
+      },
+      {
+        "text": "SSH KEY",
+        "correct": true
+      },
+      {
+        "text": "SAML SSO for enterprise accounts",
+        "correct": true
+      },
+      {
+        "text": "Passkey authentication",
+        "correct": true
+      },
+      {
+        "text": "OAuth tokens for third-party app integrations",
+        "correct": true
+      },
+      {
+        "text": "QR code system linked to a mobile device",
+        "correct": false
+      },
+      {
+        "text": "Authentication via social media accounts like Facebook or Google",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github",
+    "course": "admin"
+  },
+  {
+    "question": "How does GitHub Enterprise Cloud differ from GitHub Enterprise Server?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Enterprise Cloud is hosted by GitHub, while GitHub Enterprise Server is hosted on your own servers or a cloud provider.",
+        "correct": true
+      },
+      {
+        "text": "GitHub Enterprise Cloud is hosted on your servers, while GitHub Enterprise Server is hosted by GitHub",
+        "correct": false
+      },
+      {
+        "text": "GitHub Enterprise Cloud offers only public repositories, while GitHub Enterprise Server offers private repositories",
+        "correct": false
+      },
+      {
+        "text": "GitHub Enterprise Cloud is designed for individual use, while GitHub Enterprise Server is for organizations",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-for-enterprises#about-deployment-options",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following are extra features provided by GitHub Enterprise Cloud over GitHub Free plan?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "SAML authentication",
+        "correct": true
+      },
+      {
+        "text": "Additional GitHub Actions minutes",
+        "correct": true
+      },
+      {
+        "text": "Privately published GitHub Pages sites",
+        "correct": true
+      },
+      {
+        "text": "Ability to restrict email notifications to verified domains",
+        "correct": true
+      },
+      {
+        "text": "Free public repositories for all users",
+        "correct": false
+      },
+      {
+        "text": "Unlimited private repositories for individual users",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-enterprise-cloud",
+    "course": "admin"
+  },
+  {
+    "question": "What is the purpose of enterprise accounts in GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "To provide administrators with a single point of visibility and management across multiple organizations",
+        "correct": true
+      },
+      {
+        "text": "To provide individual users with unlimited private repositories",
+        "correct": false
+      },
+      {
+        "text": "To offer free access to GitHub Enterprise Server",
+        "correct": false
+      },
+      {
+        "text": "To allow users to manage their public and private contributions separately",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-enterprise-cloud",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following is a management option exclusive to GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Using Enterprise Managed Users to create and manage user accounts through your IdP",
+        "correct": true
+      },
+      {
+        "text": "Allowing users to create and manage their own personal accounts without restrictions",
+        "correct": false
+      },
+      {
+        "text": "Forcing all users to adopt a uniform coding standard",
+        "correct": false
+      },
+      {
+        "text": "Requiring all code to be reviewed by GitHub before being published",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-enterprise-cloud",
+    "course": "admin"
+  },
+  {
+    "question": "Which is the main restriction of Enterprise Managed User accounts in GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "They cannot interact with public repositories outside their enterprise.",
+        "correct": true
+      },
+      {
+        "text": "They are restricted to a single organization within the GitHub Enterprise account.",
+        "correct": false
+      },
+      {
+        "text": "They require administrator approval to create or join organizations outside the enterprise.",
+        "correct": false
+      },
+      {
+        "text": "Access to third-party integrations is limited and must be approved by an enterprise administrator.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-enterprise-cloud",
+    "course": "admin"
+  },
+  {
+    "question": "What is GitHub Enterprise Server primarily designed for?",
+    "type": "single",
+    "options": [
+      {
+        "text": "A self-hosted platform for software development within your enterprise",
+        "correct": true
+      },
+      {
+        "text": "A cloud-based software development platform for open-source projects",
+        "correct": false
+      },
+      {
+        "text": "A platform for individual developers to host personal projects",
+        "correct": false
+      },
+      {
+        "text": "A service for deploying and managing containerized applications",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.21/admin/overview/about-github-enterprise-server",
+    "course": "admin"
+  },
+  {
+    "question": "Which environments can GitHub Enterprise Server be deployed to?",
+    "type": "single",
+    "options": [
+      {
+        "text": "On-premises data center or to a public cloud service (e.g., AWS, GCP, Azure)",
+        "correct": true
+      },
+      {
+        "text": "Exclusively to private cloud environments",
+        "correct": false
+      },
+      {
+        "text": "Only on GitHub-managed servers",
+        "correct": false
+      },
+      {
+        "text": "Directly onto personal computing devices",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.21/admin/overview/about-github-enterprise-server",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following is a key feature of GitHub Enterprise Server?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Runs on your infrastructure and governed by access and security controls you define",
+        "correct": true
+      },
+      {
+        "text": "Unlimited public and private repositories on GitHub.com",
+        "correct": false
+      },
+      {
+        "text": "Free access to GitHub Actions and GitHub Packages",
+        "correct": false
+      },
+      {
+        "text": "Automatic deployment to any cloud service provider",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.21/admin/overview/about-github-enterprise-server",
+    "course": "admin"
+  },
+  {
+    "question": "How can GitHub Enterprise Server's administration be handled?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Via browser, administrative SSH access, and REST or GraphQL APIs",
+        "correct": true
+      },
+      {
+        "text": "Only through direct access to the server's console",
+        "correct": false
+      },
+      {
+        "text": "Via GitHub.com's web interface exclusively",
+        "correct": false
+      },
+      {
+        "text": "Through third-party management tools only",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.21/admin/overview/about-github-enterprise-server",
+    "course": "admin"
+  },
+  {
+    "question": "What does GitHub recommend for safeguarding against data loss in GitHub Enterprise Server?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Establishing a plan for disaster recovery and configuring backups",
+        "correct": true
+      },
+      {
+        "text": "Using third-party cloud storage services for backup",
+        "correct": false
+      },
+      {
+        "text": "Relying on GitHub's automatic cloud backup services",
+        "correct": false
+      },
+      {
+        "text": "Manual backup by exporting data to local storage periodically",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.21/admin/overview/about-github-enterprise-server",
+    "course": "admin"
+  },
+  {
+    "question": "What's the usage cost of GitHub Actions for public repositories?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Actions usage is free for public repositories.",
+        "correct": true
+      },
+      {
+        "text": "GitHub Actions incurs a charge for every minute used in public repositories.",
+        "correct": false
+      },
+      {
+        "text": "Public repositories are given half the amount of free minutes compared to private repositories.",
+        "correct": false
+      },
+      {
+        "text": "GitHub Actions is not available for public repositories.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "course": "admin"
+  },
+  {
+    "question": "How are minutes calculated for jobs that run on different operating systems in GitHub Actions?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Jobs on Windows and macOS consume minutes at 2 and 10 times the rate of jobs on Linux runners.",
+        "correct": true
+      },
+      {
+        "text": "All jobs, regardless of the operating system, consume minutes at the same rate.",
+        "correct": false
+      },
+      {
+        "text": "Jobs on Linux consume minutes at 2 and 10 times the rate of jobs on Windows and macOS runners.",
+        "correct": false
+      },
+      {
+        "text": "Only jobs on macOS consume minutes at a different rate, 5 times that of Linux and Windows.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "course": "admin"
+  },
+  {
+    "question": "What is the default spending limit for GitHub Actions on monthly-billed accounts?",
+    "type": "single",
+    "options": [
+      {
+        "text": "The default spending limit is 0$, preventing additional usage beyond the included amounts.",
+        "correct": true
+      },
+      {
+        "text": "The default spending limit is 50$, allowing some overage beyond the included amounts.",
+        "correct": false
+      },
+      {
+        "text": "There is no default spending limit, and users are billed for any usage beyond the free tier.",
+        "correct": false
+      },
+      {
+        "text": "The default spending limit varies based on the account's historical usage.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "course": "admin"
+  },
+  {
+    "question": "How can an organization owner find statistics on license usage for their GitHub Enterprise Server?",
+    "type": "single",
+    "options": [
+      {
+        "text": "By navigating to the `Site admin` dashboard to view the license usage under `Enterprise account` settings.",
+        "correct": true
+      },
+      {
+        "text": "Through direct email requests to GitHub Support.",
+        "correct": false
+      },
+      {
+        "text": "Checking the organization's public profile page for real-time stats.",
+        "correct": false
+      },
+      {
+        "text": "Using the GitHub API to fetch real-time license usage data for GitHub Enterprise Server.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-server@3.21/billing/how-tos/manage-plan-and-licenses/view-enterprise-usage",
+    "course": "admin"
+  },
+  {
+    "question": "How can an organization admin set default permissions for new members in a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "In the `Access` section of the organization's settings, select `Member privileges`, then under `Base permissions`, choose a permissions level and confirm the change.",
+        "correct": true
+      },
+      {
+        "text": "Default permissions are automatically determined by GitHub based on the organization's activity and cannot be manually set.",
+        "correct": false
+      },
+      {
+        "text": "By individually setting permissions for each new member as they are added to the organization, with no default level available.",
+        "correct": false
+      },
+      {
+        "text": "Default permissions for new members are set through a GitHub API call specifying the desired base permission level for the organization.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/setting-base-permissions-for-an-organization#setting-base-permissions",
+    "course": "admin"
+  },
+  {
+    "question": "How does team synchronization with Microsoft Entra ID (previously Azure AD) benefit GitHub Enterprise Cloud organizations?",
+    "type": "single",
+    "options": [
+      {
+        "text": "It allows for automatic reflection of membership changes in the IdP group on GitHub, reducing the need for manual updates and custom scripts by synchronizing teams in GitHub organizations with IdP groups.",
+        "correct": true
+      },
+      {
+        "text": "It enables GitHub to serve as an identity provider for Microsoft Entra ID, streamlining user authentication processes.",
+        "correct": false
+      },
+      {
+        "text": "It automatically converts Microsoft Entra ID group memberships into corresponding GitHub repositories, facilitating resource allocation.",
+        "correct": false
+      },
+      {
+        "text": "It backs up GitHub organization data to Microsoft Entra ID servers, providing an additional layer of data redundancy.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/managing-team-synchronization-for-organizations-in-your-enterprise",
+    "course": "admin"
+  },
+  {
+    "question": "What is the primary purpose of a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "To allow businesses and open-source projects to collaborate across many projects at once with advanced security and administrative features.",
+        "correct": true
+      },
+      {
+        "text": "To provide individual users with personal space to host their private projects.",
+        "correct": false
+      },
+      {
+        "text": "To serve as a backup service for code repositories.",
+        "correct": false
+      },
+      {
+        "text": "To offer a platform for personal blogging and website hosting.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations#about-organizations",
+    "course": "admin"
+  },
+  {
+    "question": "Which role in a GitHub organization has the authority to manage access to the organization's resources?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Organization owner",
+        "correct": true
+      },
+      {
+        "text": "Team member",
+        "correct": false
+      },
+      {
+        "text": "Outside collaborator",
+        "correct": false
+      },
+      {
+        "text": "Repository contributor",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "How can access management and collaboration be simplified within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "By creating nested teams that reflect the group's structure, with cascading access permissions.",
+        "correct": true
+      },
+      {
+        "text": "Through the use of single sign-on (SSO) for all members exclusively.",
+        "correct": false
+      },
+      {
+        "text": "By granting all members owner-level permissions.",
+        "correct": false
+      },
+      {
+        "text": "Limiting repository creation to organization owners only.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations#about-organizations",
+    "course": "admin"
+  },
+  {
+    "question": "Which GitHub plan allows to use secret scanning in private repositories?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Any GitHub Enterprise plan with a GHAS license",
+        "correct": true
+      },
+      {
+        "text": "GitHub Enterprise Cloud",
+        "correct": false
+      },
+      {
+        "text": "GitHub Enterprise Server",
+        "correct": false
+      },
+      {
+        "text": "GitHub Pro",
+        "correct": false
+      },
+      {
+        "text": "GitHub Team",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security",
+    "course": "admin"
+  },
+  {
+    "question": "What is the advantage of having an enterprise account on GitHub Enterprise Cloud for an organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "It allows owners to centrally manage policy and billing for multiple organizations.",
+        "correct": true
+      },
+      {
+        "text": "It provides unlimited private repositories for individual users.",
+        "correct": false
+      },
+      {
+        "text": "It offers a free domain for hosting the organization's website.",
+        "correct": false
+      },
+      {
+        "text": "It automatically enrolls the organization in a premium support plan.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-for-enterprises#about-github-for-enterprises",
+    "course": "admin"
+  },
+  {
+    "question": "How can an organization enhance the security of their GitHub Actions workflows?",
+    "type": "single",
+    "options": [
+      {
+        "text": "By adopting security practices like secure handling of secrets and regularly reviewing audit logs for anomalies.",
+        "correct": true
+      },
+      {
+        "text": "By requiring all members to use biometric authentication for accessing GitHub.",
+        "correct": false
+      },
+      {
+        "text": "By making all repositories within the organization public to ensure transparency.",
+        "correct": false
+      },
+      {
+        "text": "By disabling the creation and processing of issues and pull requests to reduce attack surfaces.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/reference/security/secure-use",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following are NOT recognized roles within a GitHub organization?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Organization owners",
+        "correct": false
+      },
+      {
+        "text": "Organization members",
+        "correct": false
+      },
+      {
+        "text": "Organization moderators",
+        "correct": false
+      },
+      {
+        "text": "Billing managers",
+        "correct": false
+      },
+      {
+        "text": "Security Managers",
+        "correct": false
+      },
+      {
+        "text": "Outside Collaborators",
+        "correct": false
+      },
+      {
+        "text": "GitHub App managers",
+        "correct": false
+      },
+      {
+        "text": "Project managers",
+        "correct": true
+      },
+      {
+        "text": "External Contributors",
+        "correct": true
+      },
+      {
+        "text": "Project Codeowners",
+        "correct": true
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization#about-organization-roles",
+    "course": "admin"
+  },
+  {
+    "question": "Which role in a GitHub organization has the highest level of access?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Owner",
+        "correct": true
+      },
+      {
+        "text": "Member",
+        "correct": false
+      },
+      {
+        "text": "Admin",
+        "correct": false
+      },
+      {
+        "text": "Billing manager",
+        "correct": false
+      },
+      {
+        "text": "Outside collaborator",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "What are the default permissions of a member in a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Members can create private repositories (subject to the organization's policy) and participate in projects within the organization to which they are granted access.",
+        "correct": true
+      },
+      {
+        "text": "They have the ability to delete the organization.",
+        "correct": false
+      },
+      {
+        "text": "They can manage billing information.",
+        "correct": false
+      },
+      {
+        "text": "Members cannot interact with the organization's repositories until promoted to owner.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "What is the primary responsibility of a billing manager in a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Managing billing settings for the organization, including updating payment methods and reviewing invoices.",
+        "correct": true
+      },
+      {
+        "text": "They can manage team permissions and repository settings.",
+        "correct": false
+      },
+      {
+        "text": "Creating and deleting all repositories within the organization.",
+        "correct": false
+      },
+      {
+        "text": "Assigning and removing organization owners.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "How does the role of an outside collaborator differ from that of a member within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Outside collaborators are assigned access on a repository-by-repository basis, while members may have broader permissions within the organization depending on their role.",
+        "correct": true
+      },
+      {
+        "text": "Outside collaborators have the capability to modify organization settings.",
+        "correct": false
+      },
+      {
+        "text": "There is no distinction in access levels between outside collaborators and members.",
+        "correct": false
+      },
+      {
+        "text": "Outside collaborators can add or remove members from the organization.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "How can an organization owner change the role of a member within the organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "By navigating to the `People` tab in the Organization and adjusting the member's role from the list.",
+        "correct": true
+      },
+      {
+        "text": "Members can change their own roles within the organization settings.",
+        "correct": false
+      },
+      {
+        "text": "By deleting and re-inviting the member with the desired role.",
+        "correct": false
+      },
+      {
+        "text": "Role changes within an organization are not possible; a new organization must be created.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "How can you give a user the minimum required permissions necessary for accessing a specific repository within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Add the user as an outside collaborator to the repository with `Read` access, granting them the ability to clone the repository without allowing them to push changes.",
+        "correct": true
+      },
+      {
+        "text": "Automatically grant them 'Owner' access to ensure they can manage organization settings and repository access.",
+        "correct": false
+      },
+      {
+        "text": "Provide them with 'Write' access to all repositories in the organization to ensure they can contribute to projects.",
+        "correct": false
+      },
+      {
+        "text": "It's not possible to grant users access to specific repositories; they must be given access to the entire organization.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "What are the key features and functionalities of teams within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Teams in GitHub organizations enable managing access and notifications for groups reflecting the company's structure, with capabilities for admin, read, or write access to repositories, mentioning for notifications, and the use of nested teams for hierarchical management.",
+        "correct": true
+      },
+      {
+        "text": "Teams are solely for social networking within GitHub, allowing members of an organization to communicate and share updates without any impact on repository access or organizational notifications.",
+        "correct": false
+      },
+      {
+        "text": "GitHub teams are identical to organization members, with no distinct features or functionalities, such as access management or notifications.",
+        "correct": false
+      },
+      {
+        "text": "Teams within GitHub can include outside collaborators and are mainly used for external communication, without any internal organizational structure or repository access permissions.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "What distinguishes a visible team from a secret team in a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Visible teams can be viewed and mentioned by any organization member, whereas secret teams are only visible to team members and organization owners, enhancing privacy for sensitive collaborations.",
+        "correct": true
+      },
+      {
+        "text": "Visible teams have access to all repositories by default, while secret teams do not have any repository access until explicitly granted.",
+        "correct": false
+      },
+      {
+        "text": "Secret teams can manage organization settings, unlike visible teams which can only manage repository settings.",
+        "correct": false
+      },
+      {
+        "text": "There is no functional difference; the terms simply reflect the team's preference for communication.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "How do nested teams benefit an organization's structure within GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Nested teams reflect the organization's hierarchy, inheriting access permissions from parent teams and streamlining permission management and communication across multiple levels of the organization.",
+        "correct": true
+      },
+      {
+        "text": "Nested teams complicate the organization's structure and should be avoided to simplify team management.",
+        "correct": false
+      },
+      {
+        "text": "Child teams can override the access permissions of their parent teams, providing flexibility in access control.",
+        "correct": false
+      },
+      {
+        "text": "Members of nested teams have restricted access to communicate with members of their parent teams, enhancing security.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "What can be found on a team’s page within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Team members, child teams, the team’s repositories, and access to team settings, including the ability to update the team’s description and profile picture.",
+        "correct": true
+      },
+      {
+        "text": "A live chat feature that allows real-time communication between team members.",
+        "correct": false
+      },
+      {
+        "text": "Financial reports related to the team's use of organization resources.",
+        "correct": false
+      },
+      {
+        "text": "External links to non-GitHub resources used by the team.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "What is the role of a Security Manager within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "A security manager has permissions to view security alerts and manage settings for code security across the organization, in addition to read permissions for all repositories.",
+        "correct": true
+      },
+      {
+        "text": "Security managers are responsible for financial transactions and billing information security within the organization.",
+        "correct": false
+      },
+      {
+        "text": "They can delete or transfer ownership of any repository within the organization for security reasons.",
+        "correct": false
+      },
+      {
+        "text": "Security managers exclusively manage two-factor authentication settings for all organization members.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "What permissions does a GitHub App manager have within an organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub App managers can manage the settings of GitHub App registrations owned by the organization but do not have permissions to install or uninstall GitHub Apps.",
+        "correct": true
+      },
+      {
+        "text": "They can access and modify the source code of any GitHub Apps owned by the organization.",
+        "correct": false
+      },
+      {
+        "text": "GitHub App managers are the only roles that can create new GitHub Apps within the organization.",
+        "correct": false
+      },
+      {
+        "text": "They have the ability to grant app installation permissions to outside collaborators.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/adding-and-removing-github-app-managers-in-your-organization#about-github-app-managers",
+    "course": "admin"
+  },
+  {
+    "question": "What roles can a team member hold within a GitHub team?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Team maintainer, Team member",
+        "correct": true
+      },
+      {
+        "text": "Project manager, Contributor, Viewer",
+        "correct": false
+      },
+      {
+        "text": "Repository owner, Repository collaborator",
+        "correct": false
+      },
+      {
+        "text": "Billing manager, Security manager, App manager",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams",
+    "course": "admin"
+  },
+  {
+    "question": "Which repository role in a GitHub organization is recommended for contributors who need to proactively manage issues and pull requests without having write access?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Triage",
+        "correct": true
+      },
+      {
+        "text": "Read",
+        "correct": false
+      },
+      {
+        "text": "Write",
+        "correct": false
+      },
+      {
+        "text": "Maintain",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization",
+    "course": "admin"
+  },
+  {
+    "question": "What are the repository roles available in a GitHub organization?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Read",
+        "correct": true
+      },
+      {
+        "text": "Triage",
+        "correct": true
+      },
+      {
+        "text": "Write",
+        "correct": true
+      },
+      {
+        "text": "Maintain",
+        "correct": true
+      },
+      {
+        "text": "Admin",
+        "correct": true
+      },
+      {
+        "text": "Owner",
+        "correct": false
+      },
+      {
+        "text": "Moderator",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization#repository-roles-for-organizations",
+    "course": "admin"
+  },
+  {
+    "question": "What functionality does the audit log provide to organization admins within a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "The audit log allows organization admins to review actions performed by members, including details such as who performed the action, what the action was, and when it was performed, aiding in security and compliance monitoring.",
+        "correct": true
+      },
+      {
+        "text": "It enables organization admins to directly modify repository settings and enforce branch protection rules.",
+        "correct": false
+      },
+      {
+        "text": "Audit access grants the ability to approve or reject code changes before they are merged.",
+        "correct": false
+      },
+      {
+        "text": "It provides a temporary permission set for performing administrative actions within a repository.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "Which formats are available for exporting the audit log from a GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "JSON and CSV.",
+        "correct": true
+      },
+      {
+        "text": "PDF and DOCX.",
+        "correct": false
+      },
+      {
+        "text": "TXT and RTF.",
+        "correct": false
+      },
+      {
+        "text": "ZIP.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "How can an organization admin search the audit log for events related to webhook modifications?",
+    "type": "single",
+    "options": [
+      {
+        "text": "By using the `operation` qualifier in the search query, such as `operation:modify` to find events where an existing resource, like a webhook, was modified.",
+        "correct": true
+      },
+      {
+        "text": "Directly typing 'webhook modifications' into the audit log search bar.",
+        "correct": false
+      },
+      {
+        "text": "Filtering the audit log exclusively by date range without the ability to specify event types.",
+        "correct": false
+      },
+      {
+        "text": "Using voice commands to verbally request a search for webhook modification events.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "Why might webhooks be considered an efficient alternative to the audit log or API polling in certain use cases within GitHub organizations?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Webhooks provide real-time notifications to your server when specific events occur, which can be more efficient than searching the audit log or polling the API for those events.",
+        "correct": true
+      },
+      {
+        "text": "Webhooks allow organization admins to manually review and approve each event before it is logged.",
+        "correct": false
+      },
+      {
+        "text": "They provide a more detailed and comprehensive log of events than the audit log.",
+        "correct": false
+      },
+      {
+        "text": "Webhooks are the only method to receive notifications about private repository actions.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "Which tools can be used to remove sensitive data from a Git repository's history?",
+    "type": "single",
+    "options": [
+      {
+        "text": "git filter-repo & BFG Repo-Cleaner",
+        "correct": true
+      },
+      {
+        "text": "git revert & git reset --hard",
+        "correct": false
+      },
+      {
+        "text": "git clean & git prune",
+        "correct": false
+      },
+      {
+        "text": "git gc & git reflog expire",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+    "course": "admin"
+  },
+  {
+    "question": "What should you do before running git filter-repo or BFG Repo-Cleaner to remove sensitive data from your repository?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Merge or close all open pull requests",
+        "correct": true
+      },
+      {
+        "text": "Delete the .git directory",
+        "correct": false
+      },
+      {
+        "text": "Create a new branch",
+        "correct": false
+      },
+      {
+        "text": "Push all local changes to GitHub",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+    "course": "admin"
+  },
+  {
+    "question": "After sensitive data is removed from a repository's history using `git-filter-repo` and pushed to GitHub, what is a necessary step to fully remove the data from GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Contact GitHub Support to remove cached views and references",
+        "correct": true
+      },
+      {
+        "text": "Notify all users who have forked the repository",
+        "correct": false
+      },
+      {
+        "text": "Change the repository's visibility to private",
+        "correct": false
+      },
+      {
+        "text": "Rename the repository",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github",
+    "course": "admin"
+  },
+  {
+    "question": "Which of these practices can help avoid committing sensitive data or files to a git repository?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Adding sensitive files or patterns to a `.gitignore` file",
+        "correct": true
+      },
+      {
+        "text": "Regularly changing your passwords",
+        "correct": false
+      },
+      {
+        "text": "Disabling push access to the repository",
+        "correct": false
+      },
+      {
+        "text": "Using `git add .` before all commits",
+        "correct": false
+      },
+      {
+        "text": "Disabling all `.gitignore` rules to ensure every file is tracked",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#avoiding-accidental-commits-in-the-future",
+    "course": "admin"
+  },
+  {
+    "question": "Which of these best defines GitHub Enterprise Policies?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Settings managed by enterprise owners to control aspects like repository management, team access, and security features within their GitHub organizations.",
+        "correct": true
+      },
+      {
+        "text": "Policies set at the enterprise level that dictate the billing and subscription details for all organizations under an enterprise account.",
+        "correct": false
+      },
+      {
+        "text": "Guidelines suggested by GitHub to improve collaboration and productivity across all organizations without enforcement capabilities.",
+        "correct": false
+      },
+      {
+        "text": "Default settings applied to all new repositories within an organization, which can be overridden by the organization owners.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/enforcing-policies/enforcing-policies-for-your-enterprise/enforcing-repository-management-policies-in-your-enterprise",
+    "course": "admin"
+  },
+  {
+    "question": "What are enterprise policies in the context of GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Enterprise policies mandate a uniform policy across all organizations within an enterprise.",
+        "correct": true
+      },
+      {
+        "text": "Individual user settings that apply only to personal accounts within the GitHub Enterprise Cloud, unrelated to organizational or enterprise governance.",
+        "correct": false
+      },
+      {
+        "text": "A collection of recommended practices for open-source projects hosted on GitHub, aimed at enhancing community engagement and contribution.",
+        "correct": false
+      },
+      {
+        "text": "Security protocols that automatically scan and fix vulnerabilities in the codebases across all repositories within the enterprise account.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/enforcing-policies/enforcing-policies-for-your-enterprise/enforcing-repository-management-policies-in-your-enterprise",
+    "course": "admin"
+  },
+  {
+    "question": "What steps should organization admins follow to access audit logs of actions performed within their GitHub organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Go to the Organization settings > Archive > Logs > Audit log. Then, use the Export dropdown to export as JSON or CSV.",
+        "correct": true
+      },
+      {
+        "text": "Directly email GitHub support to request an audit log be sent monthly to the organization's admin email.",
+        "correct": false
+      },
+      {
+        "text": "Navigate to the main GitHub page, use the search bar to type \"Organization audit logs\" and expect GitHub to automatically download the log.",
+        "correct": false
+      },
+      {
+        "text": "Check individual member profiles for a summary of their actions, compile these summaries manually, and format them for auditing.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+    "course": "admin"
+  },
+  {
+    "question": "Which of the following are types of access tokens supported by GitHub?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Personal Access Token (PAT)",
+        "correct": true
+      },
+      {
+        "text": "Installation Access Token for a GitHub App",
+        "correct": true
+      },
+      {
+        "text": "User Access Token for a GitHub App",
+        "correct": true
+      },
+      {
+        "text": "IoT Token for an IoT device",
+        "correct": false
+      },
+      {
+        "text": "Ephemeral Access Token for temporary access",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#githubs-token-formats",
+    "course": "admin"
+  },
+  {
+    "question": "What is the primary rate limit for authenticated personal users making REST API requests to GitHub API?",
+    "type": "single",
+    "options": [
+      {
+        "text": "5,000 requests per hour",
+        "correct": true
+      },
+      {
+        "text": "60 requests per hour",
+        "correct": false
+      },
+      {
+        "text": "15,000 requests per hour",
+        "correct": false
+      },
+      {
+        "text": "1,000 requests per hour",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api#primary-rate-limit-for-authenticated-users",
+    "course": "admin"
+  },
+  {
+    "question": "What's the difference between GitHub Apps and OAuth apps?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Apps offer granular permissions to specific repositories, while OAuth Apps request access to user data across all repositories.",
+        "correct": true
+      },
+      {
+        "text": "GitHub Apps and OAuth Apps do not differ; they provide the same level of permissions.",
+        "correct": false
+      },
+      {
+        "text": "OAuth Apps offer more granular permissions compared to GitHub Apps.",
+        "correct": false
+      },
+      {
+        "text": "GitHub Apps can only access public repositories, whereas OAuth Apps can access both public and private repositories.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps",
+    "course": "admin"
+  },
+  {
+    "question": "How can GitHub Apps react to specific events, and what are some examples of these events?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Apps subscribe to events through webhooks, which notify the app of specific actions like pull request openings or issue creations.",
+        "correct": true
+      },
+      {
+        "text": "GitHub Apps use polling to periodically check for new events on GitHub.",
+        "correct": false
+      },
+      {
+        "text": "GitHub Apps receive all events by default and must filter them in the app's code.",
+        "correct": false
+      },
+      {
+        "text": "GitHub Apps use a WebSocket connection to receive real-time notifications of all repository events.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/using-webhooks-with-github-apps#subscribing-to-webhook-events",
+    "course": "admin"
+  },
+  {
+    "question": "How can enterprises track their usage of GitHub Actions?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "By using webhooks to subscribe to information about workflow jobs and runs, and potentially using a data archiving system.",
+        "correct": true
+      },
+      {
+        "text": "By using GitHub Actions usage and performance metrics available at the organization and repository levels.",
+        "correct": true
+      },
+      {
+        "text": "By manually counting workflow runs and jobs in each repository at the end of each month.",
+        "correct": false
+      },
+      {
+        "text": "GitHub Actions usage cannot be tracked; enterprises must estimate usage based on developer feedback.",
+        "correct": false
+      }
+    ],
+    "explanation": "Note on “By using GitHub Actions usage and performance metrics available at the organization and repository levels.”: GitHub Actions metrics are accessible from the Insights tab at the organization and repository levels, providing usage and performance data such as run times, queue times, and failure rates.",
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/github-actions/getting-started-with-github-actions-for-your-enterprise/introducing-github-actions-to-your-enterprise#tracking-usage",
+    "course": "admin"
+  },
+  {
+    "question": "Who can configure IP allow lists for an enterprise on GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Enterprise owners",
+        "correct": true
+      },
+      {
+        "text": "Organization owners",
+        "correct": false
+      },
+      {
+        "text": "Security Managers",
+        "correct": false
+      },
+      {
+        "text": "Organization moderators",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/configuring-settings/hardening-security-for-your-enterprise/restricting-network-traffic-to-your-enterprise-with-an-ip-allow-list",
+    "course": "admin"
+  },
+  {
+    "question": "Can organization owners manage IP allow list entries inherited from the enterprise account's allow list?",
+    "type": "single",
+    "options": [
+      {
+        "text": "No, they cannot manage entries inherited from the enterprise account's allow list",
+        "correct": true
+      },
+      {
+        "text": "Yes, they have full control over inherited entries",
+        "correct": false
+      },
+      {
+        "text": "Yes, but only with approval from enterprise owners",
+        "correct": false
+      },
+      {
+        "text": "No, only GitHub support can manage inherited entries",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/configuration/hardening-security-for-your-enterprise/restricting-network-traffic-to-your-enterprise-with-an-ip-allow-list#about-githubs-ip-allow-list",
+    "course": "admin"
+  },
+  {
+    "question": "Which runners must you use with GitHub Actions when an IP allow list is enabled on your enterprise?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Self-hosted runners or GitHub-hosted larger runners with static IP address ranges",
+        "correct": true
+      },
+      {
+        "text": "Only GitHub-hosted standard runners",
+        "correct": false
+      },
+      {
+        "text": "Any runner without considering the IP address",
+        "correct": false
+      },
+      {
+        "text": "Only runners within the organization's network without IP restrictions",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/configuration/hardening-security-for-your-enterprise/restricting-network-traffic-to-your-enterprise-with-an-ip-allow-list#using-github-actions-with-an-ip-allow-list",
+    "course": "admin"
+  },
+  {
+    "question": "How can you ensure your self-hosted or larger GitHub hosted runners can communicate with GitHub when using an IP allow list?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Add the IP address or IP address range of your runners to the IP allow list configured for your enterprise",
+        "correct": true
+      },
+      {
+        "text": "Disable the IP allow list for GitHub Actions runners",
+        "correct": false
+      },
+      {
+        "text": "Register the runners in Enterprise > Network security > Actions settings",
+        "correct": false
+      },
+      {
+        "text": "Use a VPN for all runners to bypass the IP allow list",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/configuration/hardening-security-for-your-enterprise/restricting-network-traffic-to-your-enterprise-with-an-ip-allow-list#using-github-actions-with-an-ip-allow-list",
+    "course": "admin"
+  },
+  {
+    "question": "When an Enterprise IP allow list is in place, what happens when you try publish your GitHub Pages site from a branch instead of using a custom GitHub Actions workflow?",
+    "type": "single",
+    "options": [
+      {
+        "text": "The build runner will have access to the repository for the GitHub Pages site by default",
+        "correct": true
+      },
+      {
+        "text": "The build runner will be blocked from accessing the repository until manually added to the allow list",
+        "correct": false
+      },
+      {
+        "text": "GitHub Pages cannot be built or updated until the IP allow list is disabled",
+        "correct": false
+      },
+      {
+        "text": "You must manually trigger builds for GitHub Pages sites",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/configuration/hardening-security-for-your-enterprise/restricting-network-traffic-to-your-enterprise-with-an-ip-allow-list#using-github-pages-with-an-ip-allow-list",
+    "course": "admin"
+  },
+  {
+    "question": "What are some potential abuse vectors of enabling self-hosted runners on public repositories?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "Malicious programs running on the machine",
+        "correct": true
+      },
+      {
+        "text": "Escaping the runner sandbox environment",
+        "correct": true
+      },
+      {
+        "text": "Exposing network environment",
+        "correct": true
+      },
+      {
+        "text": "Persisting dangerous data",
+        "correct": true
+      },
+      {
+        "text": "Automatic environment cleanup after job execution can cause data loss",
+        "correct": false
+      },
+      {
+        "text": "Lower computational efficiency due to security measures",
+        "correct": false
+      },
+      {
+        "text": "Limited integration with GitHub-hosted services",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners#self-hosted-runner-security",
+    "course": "admin"
+  },
+  {
+    "question": "How should you select appropriate runners to support your workflow's specific workloads?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Choose self-hosted runners for customized environments or GitHub-hosted for automatic updates and clean instances.",
+        "correct": true
+      },
+      {
+        "text": "Always prefer GitHub-hosted runners for all workloads to ensure maximum security.",
+        "correct": false
+      },
+      {
+        "text": "Use only self-hosted runners, regardless of workload complexity, to minimize costs.",
+        "correct": false
+      },
+      {
+        "text": "Restrict to using GitHub-hosted runners with custom hardware configurations for better performance.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners#differences-between-github-hosted-and-self-hosted-runners",
+    "course": "admin"
+  },
+  {
+    "question": "How do you add a self-hosted runner to a GitHub repository?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Navigate to the repository settings, select Actions, then Runners, and follow the instructions to download, configure, and run the self-hosted runner application.",
+        "correct": true
+      },
+      {
+        "text": "Directly clone the repository to your local machine and run a specific script to automatically add it as a self-hosted runner.",
+        "correct": false
+      },
+      {
+        "text": "Email GitHub support to request the addition of a self-hosted runner to your repository.",
+        "correct": false
+      },
+      {
+        "text": "Use the GitHub API to send a request for adding a self-hosted runner without any manual configuration.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/add-runners",
+    "course": "admin"
+  },
+  {
+    "question": "What is required to add a self-hosted runner to an organization on GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Organization owner access, navigate to organization settings, select Actions, then Runners, and follow the setup instructions for the self-hosted runner.",
+        "correct": true
+      },
+      {
+        "text": "General member access with no special permissions, and utilize a GitHub Action to automatically register a self-hosted runner.",
+        "correct": false
+      },
+      {
+        "text": "Public repository access within the organization and manual script execution on the server intended as a runner.",
+        "correct": false
+      },
+      {
+        "text": "Submit a form on GitHub's website to request the GitHub team to add a self-hosted runner to your organization manually.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/add-runners",
+    "course": "admin"
+  },
+  {
+    "question": "How can you manage access to self-hosted runners in an organization using runner groups?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Create runner groups to collect sets of runners, then configure access policies for repositories within the organization.",
+        "correct": true
+      },
+      {
+        "text": "Manually assign each self-hosted runner to individual repositories without using runner groups.",
+        "correct": false
+      },
+      {
+        "text": "Use a single default runner group for all runners and repositories",
+        "correct": false
+      },
+      {
+        "text": "By creating runner groups which are then assigned to teams of people within an organization. These teams can then manage these groups and assign the runner groups to repositories they manage",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/manage-access",
+    "course": "admin"
+  },
+  {
+    "question": "What steps are involved in creating a self-hosted runner group for an organization on GitHub?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Navigate to organization settings, select Actions, click Runner groups, create a new group, and assign a repository access policy.",
+        "correct": true
+      },
+      {
+        "text": "In the `.github` repository modify the `.gitconfig` file to specify runner groups and associated access policies.",
+        "correct": false
+      },
+      {
+        "text": "Contact GitHub support to request the creation of a runner group and provide a list of repositories for access configuration.",
+        "correct": false
+      },
+      {
+        "text": "Use a GitHub Actions workflow to automatically generate runner groups based on repository activity and usage patterns.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/manage-access",
+    "course": "admin"
+  },
+  {
+    "question": "How do you change which repositories can access a specific runner group in an organization?",
+    "type": "single",
+    "options": [
+      {
+        "text": "In organization settings, navigate to Actions, select Runner groups, choose a group, and modify the repository access settings.",
+        "correct": true
+      },
+      {
+        "text": "Use the GitHub CLI to execute a command that reassigns repository access to different runner groups within the organization.",
+        "correct": false
+      },
+      {
+        "text": "Edit the runner group's configuration file located on the server hosting the self-hosted runners to update repository access.",
+        "correct": false
+      },
+      {
+        "text": "Repositories automatically gain access to all runner groups without the need for manual configuration changes.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/manage-access",
+    "course": "admin"
+  },
+  {
+    "question": "How can you use 3rd party vaults to manage secrets for GitHub Actions?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Store secrets in the 3rd party vault and authenticate from your workflow (via the vendor action/CLI) using access credentials stored as GitHub Actions secrets to retrieve them at runtime.",
+        "correct": true
+      },
+      {
+        "text": "Direct integration with 3rd party vaults is supported natively within GitHub Actions without needing any additional configuration.",
+        "correct": false
+      },
+      {
+        "text": "Third party vaults should be accessed by embedding their API keys within the workflow files and using the API or CLI of that vendor",
+        "correct": false
+      },
+      {
+        "text": "GitHub Actions does not support the use of 3rd party vaults for secret management; all secrets must be stored within GitHub.",
+        "correct": false
+      }
+    ],
+    "explanation": "Additional references:\nhttps://bitwarden.com/help/github-actions-integration/\nhttps://docs.keeper.io/keeperpam/secrets-manager/integrations/github-actions",
+    "source": "https://developer.hashicorp.com/vault/docs/platform/github-actions",
+    "course": "admin"
+  },
+  {
+    "question": "Which package managers and formats are supported by GitHub Packages?",
+    "type": "multiple",
+    "options": [
+      {
+        "text": "npm for JavaScript",
+        "correct": true
+      },
+      {
+        "text": "RubyGems for Ruby",
+        "correct": true
+      },
+      {
+        "text": "Maven and Gradle for Java",
+        "correct": true
+      },
+      {
+        "text": "Nuget for .NET",
+        "correct": true
+      },
+      {
+        "text": "Docker and OCI images",
+        "correct": true
+      },
+      {
+        "text": "Poetry for Python",
+        "correct": false
+      },
+      {
+        "text": "Cargo for Rust",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages#about-github-packages",
+    "course": "admin"
+  },
+  {
+    "question": "How can one authenticate to GitHub Packages?",
+    "type": "single",
+    "options": [
+      {
+        "text": "By authenticating using a PAT with appropriate scope",
+        "correct": true
+      },
+      {
+        "text": "GitHub Packages can be accessed and shared publicly without any authentication.",
+        "correct": false
+      },
+      {
+        "text": "Access to GitHub Packages is restricted to GitHub Enterprise accounts only.",
+        "correct": false
+      },
+      {
+        "text": "By using the default GitHub login without needing any special authentication tokens.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages#authenticating-to-github-packages",
+    "course": "admin"
+  },
+  {
+    "question": "What is required to download or publish a GitHub Package within workflows, such as with GitHub Actions or other CI/CD tools?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Use `GITHUB_TOKEN` for publishing packages associated with the workflow repository, and a PAT for installing packages from private repositories.",
+        "correct": true
+      },
+      {
+        "text": "GitHub Packages cannot be used in GitHub Actions workflows or any CI/CD tools.",
+        "correct": false
+      },
+      {
+        "text": "Only SSH keys are required for using GitHub Packages in workflows.",
+        "correct": false
+      },
+      {
+        "text": "Manual download and upload of packages is required for each workflow run.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages#authenticating-to-github-packages",
+    "course": "admin"
+  },
+  {
+    "question": "What are the differences and use cases between GitHub Packages and releases?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Packages is optimized for hosting and managing packages, offering integrated permissions management and billing, while releases are for distributing software versions directly linked to Git tags.",
+        "correct": true
+      },
+      {
+        "text": "GitHub Packages and releases are functionally identical, with no differences in use cases.",
+        "correct": false
+      },
+      {
+        "text": "Releases are used for private software distribution, whereas GitHub Packages is exclusively for public package hosting.",
+        "correct": false
+      },
+      {
+        "text": "GitHub Packages requires external CI/CD integration for distribution, unlike releases which are fully managed within GitHub.",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages#about-github-packages",
+    "course": "admin"
+  },
+  {
+    "question": "By which header can you check the number of requests you have made in the current rate limit window when using the GitHub REST API?",
+    "type": "single",
+    "options": [
+      {
+        "text": "`x-ratelimit-used`",
+        "correct": true
+      },
+      {
+        "text": "`x-ratelimit-limit`",
+        "correct": false
+      },
+      {
+        "text": "`x-ratelimit-remaining`",
+        "correct": false
+      },
+      {
+        "text": "`x-ratelimit-reset`",
+        "correct": false
+      },
+      {
+        "text": "`x-ratelimit-resource`",
+        "correct": false
+      }
+    ],
+    "explanation": null,
+    "source": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api#checking-the-status-of-your-rate-limit",
+    "course": "admin"
+  },
+  {
+    "question": "Your GitHub Actions workflow runs on every push to main. You want to keep checkout fast by downloading only the minimum Git history required, but a later step needs to run `git diff HEAD^ HEAD`. Which `actions/checkout` configuration should you use?",
+    "type": "single",
+    "options": [
+      {
+        "text": "`fetch-depth: 0`",
+        "correct": false
+      },
+      {
+        "text": "`fetch-depth: 1`",
+        "correct": false
+      },
+      {
+        "text": "`fetch-depth: 2`",
+        "correct": true
+      },
+      {
+        "text": "`fetch-depth: 5`",
+        "correct": false
+      }
+    ],
+    "explanation": "Note on “`fetch-depth: 0`”: `fetch-depth: 0` fetches the entire Git history, which satisfies the diff requirement but is slower than fetching only the required commits.\nNote on “`fetch-depth: 1`”: `fetch-depth: 1` fetches only the single commit being checked out (the default behavior), so `HEAD^` does not exist.\nNote on “`fetch-depth: 2`”: `fetch-depth: 2` fetches the current commit and its immediate parent (`HEAD^`), which is the minimum depth required.\nNote on “`fetch-depth: 5`”: `fetch-depth: 5` fetches 5 commits, which works but downloads more history than the minimum required.",
+    "source": "https://github.com/actions/checkout",
+    "course": "admin"
+  }
+]

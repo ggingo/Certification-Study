@@ -1,0 +1,254 @@
+[
+  {
+    "question": "A project manager needs to manage an organization's repository without access to sensitive or destructive actions such as deleting the repository. Which repository role is recommended?",
+    "type": "single",
+    "options": [
+      {"text": "Triage", "correct": false},
+      {"text": "Write", "correct": false},
+      {"text": "Maintain", "correct": true},
+      {"text": "Admin", "correct": false}
+    ],
+    "explanation": "The Maintain role is intended for project managers who need to manage a repository without access to sensitive or destructive actions reserved for administrators.",
+    "source": "https://docs.github.com/github/setting-up-and-managing-organizations-and-teams/repository-permission-levels-for-an-organization",
+    "course": "admin",
+    "subject": "admin_identity"
+  },
+  {
+    "question": "An organization wants a contributor to actively push changes to a repository. Which built-in repository role is recommended?",
+    "type": "single",
+    "options": [
+      {"text": "Triage", "correct": false},
+      {"text": "Write", "correct": true},
+      {"text": "Maintain", "correct": false},
+      {"text": "Admin", "correct": false}
+    ],
+    "explanation": "Write is the recommended repository role for contributors who actively push to a project. Triage supports issue and pull request management without write access.",
+    "source": "https://docs.github.com/github/setting-up-and-managing-organizations-and-teams/repository-permission-levels-for-an-organization",
+    "course": "admin",
+    "subject": "admin_identity"
+  },
+  {
+    "question": "A deployment server needs SSH access to one repository. Which key type is attached directly to that repository and is read-only by default?",
+    "type": "single",
+    "options": [
+      {"text": "A deploy key", "correct": true},
+      {"text": "A user's SSH key", "correct": false},
+      {"text": "An organization secret", "correct": false},
+      {"text": "A GitHub App client secret", "correct": false}
+    ],
+    "explanation": "A deploy key is an SSH key attached to a single repository. It is read-only by default, with an option to grant write access when adding it.",
+    "source": "https://docs.github.com/deploy-keys",
+    "course": "admin",
+    "subject": "admin_identity"
+  },
+  {
+    "question": "A repository uses a classic branch protection rule and must block merging pull requests until required status checks pass. Which setting should an administrator enable?",
+    "type": "single",
+    "options": [
+      {"text": "Require status checks to pass before merging", "correct": true},
+      {"text": "Require signed commits", "correct": false},
+      {"text": "Require linear history", "correct": false},
+      {"text": "Restrict who can push to matching branches", "correct": false}
+    ],
+    "explanation": "A branch protection rule can require selected status checks to pass before a pull request is merged into the protected branch.",
+    "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "A repository should automatically request review from designated people when a pull request changes files they own. What should the maintainers configure?",
+    "type": "single",
+    "options": [
+      {"text": "A CODEOWNERS file on the pull request's base branch", "correct": true},
+      {"text": "A repository webhook for every push", "correct": false},
+      {"text": "A required status check for each file path", "correct": false},
+      {"text": "A default branch protection rule with no code-owner entries", "correct": false}
+    ],
+    "explanation": "GitHub uses the CODEOWNERS file on the base branch to request reviews from owners of files changed by a pull request. Draft pull requests do not trigger the request until marked ready for review.",
+    "source": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "An organization wants to prevent members from creating public repositories. Which control should an owner configure?",
+    "type": "single",
+    "options": [
+      {"text": "Restrict repository creation in the organization's settings", "correct": true},
+      {"text": "Require signed commits for the default branch", "correct": false},
+      {"text": "Disable GitHub Actions for all repositories", "correct": false},
+      {"text": "Set repository base permissions to Read", "correct": false}
+    ],
+    "explanation": "Organization owners can restrict which repository types members and GitHub Apps may create. Owners can still create any type of repository.",
+    "source": "https://docs.github.com/github/setting-up-and-managing-organizations-and-teams/restricting-repository-creation-in-your-organization",
+    "course": "admin",
+    "subject": "admin_identity"
+  },
+  {
+    "question": "A repository needs to publish instructions for reporting security vulnerabilities. What file should it provide as its security policy?",
+    "type": "single",
+    "options": [
+      {"text": "SECURITY.md", "correct": true},
+      {"text": "CODEOWNERS", "correct": false},
+      {"text": "dependabot.yml", "correct": false},
+      {"text": "SUPPORT.md", "correct": false}
+    ],
+    "explanation": "GitHub recognizes a SECURITY.md file as a repository security policy and surfaces its vulnerability-reporting guidance.",
+    "source": "https://docs.github.com/github/managing-security-vulnerabilities/adding-a-security-policy-to-your-repository",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "A repository must prevent merge commits from being introduced into a protected branch. Which branch rule enforces a linear commit history?",
+    "type": "single",
+    "options": [
+      {"text": "Require linear history", "correct": true},
+      {"text": "Require signed commits", "correct": false},
+      {"text": "Require conversation resolution", "correct": false},
+      {"text": "Require status checks to pass", "correct": false}
+    ],
+    "explanation": "Requiring linear history prevents merge commits from being pushed to the protected branch. The repository must allow squash or rebase merging.",
+    "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "A Dependabot alert identifies a vulnerable dependency, and a patched version is available. Which feature can automatically open a pull request to update the dependency?",
+    "type": "single",
+    "options": [
+      {"text": "Dependabot security updates", "correct": true},
+      {"text": "Dependabot version updates only", "correct": false},
+      {"text": "The dependency graph by itself", "correct": false},
+      {"text": "The dependency review action", "correct": false}
+    ],
+    "explanation": "When enabled, Dependabot security updates can raise pull requests to resolve alerts when a patched version is available. Version updates instead target newer dependency versions generally.",
+    "source": "https://docs.github.com/code-security/concepts/supply-chain-security/dependabot-security-updates",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "A GitHub Actions secret is named `MY_SECRET`. Which expression references it in a workflow?",
+    "type": "single",
+    "options": [
+      {"text": "`${{ secrets.MY_SECRET }}`", "correct": true},
+      {"text": "The `env` context using `MY_SECRET`", "correct": false},
+      {"text": "The `github` context using `MY_SECRET`", "correct": false},
+      {"text": "The `vars` context using `MY_SECRET`", "correct": false}
+    ],
+    "explanation": "Workflow expressions access Actions secrets through the `secrets` context, for example `${{ secrets.MY_SECRET }}`. A workflow must explicitly pass the value as an input or environment variable where it is needed.",
+    "source": "https://docs.github.com/actions/automating-your-workflow-with-github-actions/creating-and-using-encrypted-secrets",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "An organization is creating a reusable workflow template for its repositories. Which files are needed for a template with metadata?",
+    "type": "single",
+    "options": [
+      {"text": "A workflow `.yml` file and a same-named `.properties.json` metadata file", "correct": true},
+      {"text": "A workflow `.yml` file and a same-named `CODEOWNERS` file", "correct": false},
+      {"text": "A workflow `.json` file and a same-named `.properties.yml` file", "correct": false},
+      {"text": "A workflow `.yml` file and a repository `dependabot.yml` file", "correct": false}
+    ],
+    "explanation": "An organization workflow template uses a workflow file and a metadata file with the same base name; the metadata file ends in `.properties.json`.",
+    "source": "https://docs.github.com/actions/sharing-automations/creating-workflow-templates-for-your-organization",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "An organization workflow template should target each repository's default branch when a user creates a workflow from it. Which placeholder can the template use?",
+    "type": "single",
+    "options": [
+      {"text": "`$default-branch`", "correct": true},
+      {"text": "`$repository-default`", "correct": false},
+      {"text": "`${{ github.default_branch }}`", "correct": false},
+      {"text": "`main`", "correct": false}
+    ],
+    "explanation": "The `$default-branch` placeholder in an organization workflow template is replaced with the repository's default branch when the workflow is created.",
+    "source": "https://docs.github.com/actions/sharing-automations/creating-workflow-templates-for-your-organization",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "An enterprise wants to allow its own actions plus GitHub Marketplace actions from verified creators, while restricting other external actions. Which policy approach supports this?",
+    "type": "single",
+    "options": [
+      {"text": "Allow enterprise actions and selected non-enterprise actions, then enable Marketplace actions by verified creators", "correct": true},
+      {"text": "Allow all actions and reusable workflows", "correct": false},
+      {"text": "Allow enterprise actions only", "correct": false},
+      {"text": "Disable all Actions policies and rely on CODEOWNERS", "correct": false}
+    ],
+    "explanation": "The enterprise policy can allow enterprise actions plus selected non-enterprise actions, including the option for Marketplace actions created by verified creators.",
+    "source": "https://docs.github.com/enterprise-cloud@latest/admin/enforcing-policies/enforcing-policies-for-your-enterprise/enforcing-policies-for-github-actions-in-your-enterprise",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "A self-hosted Actions job is failing and an administrator needs the runner application's diagnostic logs. In which directory are these logs stored?",
+    "type": "single",
+    "options": [
+      {"text": "`_diag`", "correct": true},
+      {"text": "`_work`", "correct": false},
+      {"text": "`_tool`", "correct": false},
+      {"text": "`artifacts`", "correct": false}
+    ],
+    "explanation": "The self-hosted runner stores its diagnostic logs, including runner and worker logs, in the `_diag` directory under the runner installation.",
+    "source": "https://docs.github.com/actions/how-tos/managing-self-hosted-runners/monitoring-and-troubleshooting-self-hosted-runners",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "A workflow needs the same credential in several repositories, but only selected repositories should be able to use it. Which secret scope should an administrator choose?",
+    "type": "single",
+    "options": [
+      {"text": "An organization secret with access limited to selected repositories", "correct": true},
+      {"text": "A repository secret in one repository", "correct": false},
+      {"text": "A user-level GitHub password", "correct": false},
+      {"text": "A public repository variable", "correct": false}
+    ],
+    "explanation": "Organization secrets can be shared across repositories and their access can be limited to a selected repository list. Repository secrets are scoped to one repository.",
+    "source": "https://docs.github.com/actions/concepts/security/secrets",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "An organization wants a default CONTRIBUTING guide to appear for repositories that do not provide their own. Where should the organization add the default community health file?",
+    "type": "single",
+    "options": [
+      {"text": "A public repository named `.github` owned by the organization", "correct": true},
+      {"text": "A private repository named `templates` owned by the organization", "correct": false},
+      {"text": "The organization's profile README", "correct": false},
+      {"text": "A GitHub Pages site named `CONTRIBUTING`", "correct": false}
+    ],
+    "explanation": "GitHub can apply supported default community health files from the account's public `.github` repository to its repositories that do not contain their own versions.",
+    "source": "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file",
+    "course": "admin",
+    "subject": "admin_enterprise"
+  },
+  {
+    "question": "An organization needs to make an inactive repository read-only while preserving its content and the option to resume work later. What should an administrator do?",
+    "type": "single",
+    "options": [
+      {"text": "Archive the repository", "correct": true},
+      {"text": "Delete the repository", "correct": false},
+      {"text": "Transfer the repository to a new organization", "correct": false},
+      {"text": "Disable issues and pull requests", "correct": false}
+    ],
+    "explanation": "Archiving makes a repository read-only while preserving its content. An administrator can unarchive it later; deleting is a separate operation.",
+    "source": "https://docs.github.com/repositories/archiving-a-github-repository/archiving-repositories",
+    "course": "admin",
+    "subject": "admin_enterprise"
+  },
+  {
+    "question": "A workflow must run on a self-hosted runner labeled for Linux on ARM64. Which `runs-on` value selects runners with all three required labels?",
+    "type": "single",
+    "options": [
+      {"text": "`[self-hosted, linux, ARM64]`", "correct": true},
+      {"text": "`[linux, ARM64]`", "correct": false},
+      {"text": "`[self-hosted, linux]`", "correct": false},
+      {"text": "`ubuntu-latest`", "correct": false}
+    ],
+    "explanation": "A job's `runs-on` array can combine labels. A self-hosted runner must match every listed label to be eligible for the job.",
+    "source": "https://docs.github.com/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job",
+    "course": "admin",
+    "subject": "admin_actions"
+  }
+]

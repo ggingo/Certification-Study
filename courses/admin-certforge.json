@@ -1,0 +1,314 @@
+[
+  {
+    "question": "An organization wants members to authenticate through its IdP and be automatically removed from the organization when their access is revoked. Which configuration should it use?",
+    "type": "single",
+    "options": [
+      {
+        "text": "SAML SSO only",
+        "correct": false
+      },
+      {
+        "text": "SCIM only",
+        "correct": false
+      },
+      {
+        "text": "SAML SSO plus SCIM provisioning",
+        "correct": true
+      },
+      {
+        "text": "OAuth App approval",
+        "correct": false
+      }
+    ],
+    "explanation": "SAML SSO provides authentication; SCIM provisions and deprovisions organization membership. This question is about organization-level SAML and SCIM for GitHub Enterprise Cloud, not Enterprise Managed Users.",
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-saml-single-sign-on-for-your-organization/about-scim-for-organizations",
+    "course": "admin",
+    "subject": "admin_identity"
+  },
+  {
+    "question": "An organization sets base permissions to `Read`. A member has no team or direct access to Repository Z. What effective access does the member have?",
+    "type": "single",
+    "options": [
+      {
+        "text": "No access",
+        "correct": false
+      },
+      {
+        "text": "Read",
+        "correct": true
+      },
+      {
+        "text": "Write",
+        "correct": false
+      },
+      {
+        "text": "Admin",
+        "correct": false
+      }
+    ],
+    "explanation": "Organization base permissions apply to members across repositories owned by the organization. Outside collaborators are excluded, and a higher direct or team permission can override the base permission.",
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/setting-base-permissions-for-an-organization",
+    "course": "admin",
+    "subject": "admin_identity"
+  },
+  {
+    "question": "An enterprise wants to require signed commits on `main` across repositories in multiple organizations and configure which actors can bypass the rule. Which feature best fits?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Classic branch protection only",
+        "correct": false
+      },
+      {
+        "text": "Repository rulesets at the enterprise level",
+        "correct": true
+      },
+      {
+        "text": "CODEOWNERS only",
+        "correct": false
+      },
+      {
+        "text": "Team synchronization",
+        "correct": false
+      }
+    ],
+    "explanation": "Enterprise-level rulesets can target repositories across organizations, require signed commits, and define bypass actors.",
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "Multiple teams report failed pushes at the same time. What should an administrator check first?",
+    "type": "single",
+    "options": [
+      {
+        "text": "The organization's webhook history",
+        "correct": false
+      },
+      {
+        "text": "GitHub's service status",
+        "correct": true
+      },
+      {
+        "text": "The CODEOWNERS file in each repository",
+        "correct": false
+      },
+      {
+        "text": "The Actions billing dashboard",
+        "correct": false
+      }
+    ],
+    "explanation": "A simultaneous failure across teams may indicate a GitHub service incident. Check the official status page before investigating repository-specific settings.",
+    "source": "https://www.githubstatus.com/",
+    "course": "admin",
+    "subject": "admin_enterprise"
+  },
+  {
+    "question": "An enterprise requires LDAP and CAS authentication, along with control over data residency within its own network. Which deployment model best fits?",
+    "type": "single",
+    "options": [
+      {
+        "text": "GitHub Free",
+        "correct": false
+      },
+      {
+        "text": "GitHub Enterprise Cloud",
+        "correct": false
+      },
+      {
+        "text": "GitHub Enterprise Server",
+        "correct": true
+      },
+      {
+        "text": "GitHub Team",
+        "correct": false
+      }
+    ],
+    "explanation": "GitHub Enterprise Server is self-hosted and supports LDAP and CAS authentication, allowing an enterprise to control where its instance and data are hosted.",
+    "source": "https://docs.github.com/en/enterprise-server@3.22/admin/managing-iam/using-cas-for-enterprise-iam/using-cas",
+    "course": "admin",
+    "subject": "admin_enterprise"
+  },
+  {
+    "question": "The primary GitHub Enterprise Server appliance fails. What is the normal failover action?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Automatic failover occurs without administrator action",
+        "correct": false
+      },
+      {
+        "text": "Run `ghe-repl-promote` on the replica, then redirect traffic",
+        "correct": true
+      },
+      {
+        "text": "Restore from backup on the failed primary before users reconnect",
+        "correct": false
+      },
+      {
+        "text": "Run `ghe-backup` on the failed primary",
+        "correct": false
+      }
+    ],
+    "explanation": "Failover is a manual operation: promote the replica with `ghe-repl-promote`, then redirect traffic to the new primary.",
+    "source": "https://docs.github.com/en/enterprise-server@3.22/admin/enterprise-management/configuring-high-availability/initiating-a-failover-to-your-replica-appliance",
+    "course": "admin",
+    "subject": "admin_enterprise"
+  },
+  {
+    "question": "Which GitHub Connect feature helps avoid double-counting users across GitHub Enterprise Server and GitHub Enterprise Cloud?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Required workflows",
+        "correct": false
+      },
+      {
+        "text": "License sync",
+        "correct": true
+      },
+      {
+        "text": "Audit log streaming",
+        "correct": false
+      },
+      {
+        "text": "Merge queue",
+        "correct": false
+      }
+    ],
+    "explanation": "Synchronizing license usage lets GitHub deduplicate users across Enterprise Server and Enterprise Cloud deployments.",
+    "source": "https://docs.github.com/en/enterprise-server@3.23/admin/configuring-settings/configuring-github-connect/enabling-automatic-user-license-sync-for-your-enterprise",
+    "course": "admin",
+    "subject": "admin_enterprise"
+  },
+  {
+    "question": "A team wants pull requests to fail when they introduce a high-severity vulnerable package. Which implementation is correct?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Enable only Dependabot version updates",
+        "correct": false
+      },
+      {
+        "text": "Configure the dependency review action with `fail-on-severity: high` and require its check",
+        "correct": true
+      },
+      {
+        "text": "Enable only audit log streaming",
+        "correct": false
+      },
+      {
+        "text": "Use CODEOWNERS for dependency files",
+        "correct": false
+      }
+    ],
+    "explanation": "Configure the dependency review action's severity threshold and make its status check required for the relevant pull requests.",
+    "source": "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/configure-dependency-review-action",
+    "course": "admin",
+    "subject": "admin_security"
+  },
+  {
+    "question": "A GitHub Actions workflow must authenticate to AWS without long-lived cloud credentials. Which permission must the workflow grant to request an OIDC token?",
+    "type": "single",
+    "options": [
+      {
+        "text": "`permissions: packages: write`",
+        "correct": false
+      },
+      {
+        "text": "`permissions: id-token: write`",
+        "correct": true
+      },
+      {
+        "text": "`permissions: issues: write`",
+        "correct": false
+      },
+      {
+        "text": "`permissions: contents: write`",
+        "correct": false
+      }
+    ],
+    "explanation": "The `id-token: write` permission lets the job request a GitHub OIDC token. The workflow also needs an AWS trust configuration and an action or script to exchange the token for short-lived credentials.",
+    "source": "https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "An enterprise must retain audit events for two years. Which GitHub feature is designed to support this requirement?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Increase audit log retention in the UI to 730 days",
+        "correct": false
+      },
+      {
+        "text": "Configure audit log streaming to an external destination with an appropriate retention policy",
+        "correct": true
+      },
+      {
+        "text": "Export CSV reports from the License page weekly",
+        "correct": false
+      },
+      {
+        "text": "Use webhook delivery logs as a long-term audit system",
+        "correct": false
+      }
+    ],
+    "explanation": "Audit log streaming exports events to an external system, where the enterprise can retain them for as long as needed.",
+    "source": "https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise",
+    "course": "admin",
+    "subject": "admin_usage"
+  },
+  {
+    "question": "A self-hosted runner should not carry a previous job's environment into later jobs. Which design best limits this cross-job persistence?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Use an ephemeral runner and automate provisioning and cleanup of a clean machine for each job",
+        "correct": true
+      },
+      {
+        "text": "Reuse a persistent runner and clear only the job workspace",
+        "correct": false
+      },
+      {
+        "text": "Use a runner group without changing the runner lifecycle",
+        "correct": false
+      },
+      {
+        "text": "Add more labels to the existing persistent runner",
+        "correct": false
+      }
+    ],
+    "explanation": "An ephemeral runner processes one job and is then automatically deregistered. The operator's automation should provide a clean environment for each job and wipe or replace the underlying machine after the job.",
+    "source": "https://docs.github.com/actions/reference/runners/self-hosted-runners",
+    "course": "admin",
+    "subject": "admin_actions"
+  },
+  {
+    "question": "An enterprise needs a self-hosted runner group that can be used by selected organizations across the enterprise. Where should the group be created, and how should access be scoped?",
+    "type": "single",
+    "options": [
+      {
+        "text": "Create an enterprise-owned runner group and set organization access to selected organizations",
+        "correct": true
+      },
+      {
+        "text": "Create an organization-owned runner group and select repositories in other organizations",
+        "correct": false
+      },
+      {
+        "text": "Create a repository-owned runner group and allow all enterprise workflows",
+        "correct": false
+      },
+      {
+        "text": "Create a default runner group and rely on runner labels to restrict organizations",
+        "correct": false
+      }
+    ],
+    "explanation": "Enterprise-owned runner groups can be shared with selected organizations. An organization-owned runner group cannot serve workflows from a different organization in the enterprise.",
+    "source": "https://docs.github.com/enterprise-cloud@latest/actions/hosting-your-own-runners/managing-self-hosted-runners/managing-access-to-self-hosted-runners-using-groups",
+    "course": "admin",
+    "subject": "admin_actions"
+  }
+]

@@ -129,6 +129,7 @@
   .reinsert{font-weight:500;color:var(--yellow);font-size:13px;margin-top:4px;display:none}
   .explain{margin-top:14px;padding:12px 14px;border-left:3px solid var(--green-bd);
     background:#0f1c16;border-radius:6px;color:#c9d1d9;font-size:14px;white-space:pre-wrap;display:none}
+  .explain a{color:#58a6ff}
   .actions{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
   button{font:inherit;font-weight:600;border-radius:8px;padding:10px 20px;cursor:pointer;border:1px solid transparent}
   .primary{background:var(--green);color:#fff;border-color:#2ea04366}
@@ -216,6 +217,9 @@
   .coursebar .cbtn:hover{border-color:#3d444d;color:#e6edf3}
   .coursebar .cbtn.active{background:#1f6feb;border-color:#1f6feb;color:#fff}
   .coursebar .cbtn .cc{opacity:.7;font-weight:500;margin-left:7px}
+  .course-notice{margin:0 0 14px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;
+    color:var(--muted);font-size:12px}
+  .course-notice a{color:#58a6ff}
 </style>
 </head>
 <body>
@@ -229,6 +233,7 @@
   </header>
 
   <div class="coursebar" id="courseBar"></div>
+  <div class="course-notice" id="courseNotice" hidden></div>
 
   <div class="search">
     <input id="searchInput" type="search" autocomplete="off"
@@ -267,9 +272,10 @@ const ALL_QUESTIONS = __QUESTIONS_DATA__;
 /* ---- course selection (single-select; each course is its own independent quiz) ---- */
 const COURSE_META = {
   foundations: {label:"GitHub Foundations",  title:"GitHub Foundations Certification Practice Quiz"},
-  copilot:     {label:"Copilot Fundamentals", title:"GitHub Copilot Fundamentals Practice Quiz"}
+  copilot:     {label:"Copilot Fundamentals", title:"GitHub Copilot Fundamentals Practice Quiz"},
+  admin:       {label:"GitHub Administration", title:"GitHub Administration Certification Practice Quiz"}
 };
-const COURSE_ORDER = ["foundations","copilot"];
+const COURSE_ORDER = ["foundations","copilot","admin"];
 function courseOf(q){ return q.course || "foundations"; }
 const COURSE_COUNTS = {};
 ALL_QUESTIONS.forEach(q=>{ const c=courseOf(q); COURSE_COUNTS[c]=(COURSE_COUNTS[c]||0)+1; });
@@ -294,6 +300,27 @@ function renderCourseBar(){
   const bar=document.getElementById('courseBar'); if(!bar) return;
   const meta=COURSE_META[currentCourse];
   if(meta&&meta.title){ const h1=document.getElementById('quizTitle'); if(h1) h1.textContent=meta.title; document.title=meta.title; }
+  const notice=document.getElementById('courseNotice');
+  notice.hidden=currentCourse!=='admin';
+  if(currentCourse==='admin'){
+    notice.replaceChildren(document.createTextNode('This set includes 97 questions from ghcertified and 18 reviewed questions adapted from lgmorand (both GPL-3.0), plus 12 adapted questions from CertForge (MIT). These sources are provided without warranty. '));
+    for(const [label,url] of [
+      ['View the ghcertified GPL-3.0 license','./courses/admin-source/LICENSE'],
+      ['View ghcertified questions','https://github.com/v-fidelusaleksander/ghcertified/tree/eb61987aff40ee81a05a860454ec6f23567f6e0b/questions/en/admin'],
+      ['View the lgmorand GPL-3.0 license','./courses/admin-lgmorand-source/LICENSE'],
+      ['View lgmorand questions','https://github.com/lgmorand/github-certification-preparation-guide/tree/ea54822679af92b3009c1379c5eac48354c45cc1/content/exams/exam-github-administration.md'],
+      ['View the CertForge MIT license','./courses/admin-certforge-source/LICENSE'],
+      ['View CertForge questions','https://github.com/certforge/GH_100_Cert_Prep/tree/c21d5c3c3b86e35c41c523e12076b738339504b5/practice-questions']
+    ]){
+      const link=document.createElement('a');
+      link.href=url;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      link.textContent=label;
+      notice.appendChild(link);
+      if(label!=='View CertForge questions') notice.appendChild(document.createTextNode(' · '));
+    }
+  }
   if(AVAILABLE_COURSES.length<2){ bar.style.display='none'; return; }
   let html='<span class="clbl">Study set</span>';
   for(const c of AVAILABLE_COURSES){
@@ -1016,9 +1043,19 @@ function grade(){
     queue.splice(pos,0,q);
     document.getElementById('reinsert').style.display='block';
   }
-  if(q.explanation){
+  if(q.explanation || (typeof q.source==='string' && /^https:\/\//.test(q.source))){
     const ex=document.getElementById('explain');
-    ex.textContent=q.explanation; ex.style.display='block';
+    ex.textContent=q.explanation || '';
+    if(typeof q.source==='string' && /^https:\/\//.test(q.source)){
+      const link=document.createElement('a');
+      link.href=q.source;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      link.textContent='Read the documentation';
+      if(q.explanation) ex.appendChild(document.createElement('br'));
+      ex.appendChild(link);
+    }
+    ex.style.display='block';
   }
   document.getElementById('submit').style.display='none';
   const sk=document.getElementById('skipBtn'); if(sk) sk.style.display='none';
@@ -1217,7 +1254,12 @@ const SUBJECTS=[
   {key:'cop_features',label:'Features & Modes',kw:['code completion','copilot chat','agent mode','inline suggestion','autocomplete','copilot cli','pull request summary','code suggestion'],course:'copilot'},
   {key:'cop_data',label:'Data Handling & Privacy',kw:['data handling','telemetry','code referencing','duplication detection','data retention','privacy','prompt and suggestion','your code'],course:'copilot'},
   {key:'cop_admin',label:'Administration & Policy',kw:['policy management','organization setting','content exclusion','audit','copilot admin','enterprise account','manage access'],course:'copilot'},
-  {key:'cop_ide',label:'Editor & IDE Integration',kw:['visual studio','vs code','jetbrains','neovim','ide','editor','extension'],course:'copilot'}
+  {key:'cop_ide',label:'Editor & IDE Integration',kw:['visual studio','vs code','jetbrains','neovim','ide','editor','extension'],course:'copilot'},
+  {key:'admin_identity',label:'Identities & Access',kw:['identity provider','saml','scim','managed user','two-factor','2fa','authentication','team synchronization','team sync','outside collaborator','billing manager','repository role','base permission','access to your organization','organization owner','personal access token','oidc'],course:'admin'},
+  {key:'admin_enterprise',label:'Enterprise Environment',kw:['enterprise server','enterprise cloud','deployment','data residency','license','support bundle','ghe.com','enterprise account','support for','support plan'],course:'admin'},
+  {key:'admin_security',label:'Security & Compliance',kw:['security','codeql','dependabot','secret scanning','vulnerability','vulnerable','ruleset','audit log','oauth app','github app','security advisory','compliance','secure'],course:'admin'},
+  {key:'admin_actions',label:'GitHub Actions',kw:['github actions','workflow','runner','actions secret','actions token','oidc','concurrency','third party vault'],course:'admin'},
+  {key:'admin_usage',label:'Monitoring & Optimization',kw:['usage metrics','performance metrics','audit log','rate limit','billing','license usage','queue time','optimize','cost'],course:'admin'}
 ];
 const SUBJECT_LABEL={general:'General / Other'};
 SUBJECTS.forEach(s=>SUBJECT_LABEL[s.key]=s.label);
@@ -1238,7 +1280,12 @@ function initSubjects(){
   QUESTIONS.forEach(q=>{
     const h=questionHaystack(q);
     const tags=[];
-    for(const s of SUBJECTS){ if(s.course && s.course!==currentCourse) continue; if(s.kw.some(k=>h.includes(k))) tags.push(s.key); }
+    const explicit=SUBJECTS.find(s=>s.key===q.subject && (!s.course || s.course===currentCourse));
+    if(explicit) tags.push(explicit.key);
+    else {
+      if(q.subject) console.warn(`Unknown subject "${q.subject}" for course "${currentCourse}"`);
+      for(const s of SUBJECTS){ if(s.course && s.course!==currentCourse) continue; if(s.kw.some(k=>h.includes(k))) tags.push(s.key); }
+    }
     if(tags.length===0) tags.push('general');
     q._subjects=tags;
   });

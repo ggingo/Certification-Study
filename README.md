@@ -1,4 +1,4 @@
-# GitHub Foundations Certification Practice Quiz — toolkit
+# GitHub Certification Practice Quiz — toolkit
 
 Everything lives in `~/github-cert-quiz/`.
 
@@ -7,6 +7,7 @@ Everything lives in `~/github-cert-quiz/`.
 - **manifest.json** — every screenshot ever transcribed, keyed by the image's content hash.
   Existing questions are never re-transcribed.
 - **questions.json** — the deduplicated question set currently in the quiz.
+- **courses/** — curated question sets, including GitHub Copilot and GitHub Administration.
 - **template.html** — the app UI/logic the builder injects questions into.
 - **update_quiz.py** — the incremental builder.
 - **publish.py** — one command to rebuild **and** push the live GitHub Pages site.
@@ -15,6 +16,28 @@ Everything lives in `~/github-cert-quiz/`.
 - **pending/** — scratch area where brand-new screenshots are staged for transcription.
 
 **Live site:** https://ggingo.github.io/Certification-Study/
+
+## GitHub Administration
+
+Select **GitHub Administration** in the study-set bar. It includes 127 questions: 97 from the
+[ghcertified English Admin question bank](https://github.com/v-fidelusaleksander/ghcertified/tree/eb61987aff40ee81a05a860454ec6f23567f6e0b/questions/en/admin),
+18 reviewed questions adapted from
+[lgmorand's GitHub Administration exam bank](https://github.com/lgmorand/github-certification-preparation-guide/tree/ea54822679af92b3009c1379c5eac48354c45cc1/content/exams),
+and 12 adapted questions from the
+[CertForge GH-100 question bank](https://github.com/certforge/GH_100_Cert_Prep/tree/c21d5c3c3b86e35c41c523e12076b738339504b5/practice-questions).
+The original ghcertified Markdown sources, attribution, and GPL-3.0 license are preserved in
+`courses/admin-source/`; run `python3 import_admin_questions.py` to regenerate its 97 quiz items.
+The selected lgmorand source file and GPL-3.0 license are preserved in
+`courses/admin-lgmorand-source/`. CertForge questions, attribution, and the MIT license are kept
+in `courses/admin-certforge.json` and `courses/admin-certforge-source/`. The selected additions
+were reviewed against current GitHub documentation; each question links to supporting docs.
+This practice set is not an official exam or affiliated with GitHub.
+
+- [GitHub Administration certification](https://learn.microsoft.com/en-us/credentials/certifications/github-administration/)
+- [GH-100 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100)
+- [Upstream ghcertified project](https://github.com/v-fidelusaleksander/ghcertified) (GPL-3.0)
+- [lgmorand GitHub certification preparation guide](https://github.com/lgmorand/github-certification-preparation-guide) (GPL-3.0)
+- [CertForge GH-100 question bank](https://github.com/certforge/GH_100_Cert_Prep) (MIT)
 
 ## Taking the quiz
 - One question at a time; radio buttons for single-answer, checkboxes for "select all that apply".
